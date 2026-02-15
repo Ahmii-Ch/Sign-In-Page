@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+    width:100%;
+    height: 100vh;
+    background:linear-gradient(to top,rgb(0,0,0,0.5)50%,rgb(0,0,0,0.9)50%),url(mountain-dark.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.logo h2{
+    width: 200px;
+    height: 70px;
+    color:#00ffff;
+    padding-top: 25px;
+    margin-left: 30px;
+    font-size: 35px;
+    font-family: Arial,sans-serif;
+    font-weight: bold;
+    float: left;
+}
+.menu{
+    width: 200px;
+    height: 70px;
+    float: left;
+}
+.menu ul{
+    display: flex;
+}
+.menu ul li{
+    list-style-type: none;
+    margin-left: 62px;
+    margin-top: 30px;
+    font-size: 25px;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-family: Arial;
+    font-size: 22px;
+    transition: 0.9s ease-in;
+}
+.menu a:hover{
+    color: #00ffff;
+}
+.search{
+    width:440px;
+    margin-left: 345px;
+    float: left;
+}
+.srch{
+    margin-top: 27px;
+    width: 220px;
+    height: 25px;
+    font-family: sans-serif;
+    background:linear-gradient(to top,rgb(0,0,0,0.5)50%,rgb(0,0,0,0.9)50%);
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #00ffff;
+    border-left: none;
+    border-top: none;
+    border-left: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    margin-left: 8px;
+    padding:7px;
+    float: left;
+}
+.btn:hover{
+    background:white;
+}
+.btn{
+    height:30px; 
+    width: 100px;
+    float: left;
+    margin-top: 38px;
+    margin-left:10px;
+    background: #00ffff;
+    color: #000;;
+    font-family: Arial;
+    font-size: 16px;
+    border-radius: 2px solid black;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+}
+.btn:focus{
+    outline: none;
+}
+.srch:focus{
+    outline: none;
+}
+.content{
+    width: 1200px;
+    float:left;
+    font-size:30px;
+    height: auto;
+}
+.content .cont-tent{
+    margin-top: 10px;
+    margin-left: 20px;
+    color: #00ffff;
+    font-family:Arial, Helvetica,;
+    letter-spacing: 2px;
+}
+.content span{
+    color: #fff;
+    font-size: 28px;
+}
+.paragraph{
+    color: #fff;
+    font-size: 18px;
+    letter-spacing: 1px;
+    font-family: Arial;
+    line-height: 30px;
+    margin-left: 30px;
+    margin-top: 5px;
+}
+.content .btn{
+    font-size: 20px;
+    margin-left: 30px;
+    width: 160px;
+    height: 40px;
+    margin-top: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+.content .btn a{
+    text-decoration: none;
+    color: #fff;
+    transition: 0.5s ease;
+}
+.content .btn:hover{
+    background:white;
+}
+.form{
+    width:250px;
+    height: 340px;
+    background:linear-gradient(to top,rgba(240, 225, 225, 0.5)50%,rgba(59, 55, 55, 0.9)50%);
+    position: absolute;
+    top: 109px;
+    left:780px;
+    padding: 25px;
+    border-radius: 10px;
+}
+.here{
+    width: 200px;
+    background:#00ffff;
+    color: #2e2727;
+    text-align: center;
+    font-size: 30px;
+    font-family:century;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.form input{
+    margin-top: 10px;
+    width: 220px;
+    height: 25px;
+    font-family: sans-serif;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #00ffff;
+    border-left: none;
+    border-top: none;
+    border-left: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    margin-left: 8px;
+    padding:7px;
+    float: left;
+}
+input:focus{
+    outline: none;
+}
+::placeholder{
+    color: #6d6a6a;
+}
+.form .login{
+    position: relative;
+    top: 3px;
+    width: 200px;
+    height: 30px;
+    margin-left:10px;
+    font-size: 20px;
+    font-family: arial;
+    background: #00ffff;
+    border-radius: 10px;
+    border: none;
+    margin-top: 2px;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+.form .login:hover{
+    background: rgb(255, 255, 255);
+}
+.form .lith{
+    margin-top:10px;
+    font-size:20px;
+    line-height: 30px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+.lith a{
+    color: #00ffff;
+    font-size:20px;
+    font-size: 25px;
+    text-decoration: none;
+    margin-right: 4px;
+}
+.icons ion-icon{
+    margin-left: 20px;
+    margin-top: 15px;
+    font-size: 35px;
+    color: #fff;
+    transition: 0.5s ease;
+}
+.icons ion-icon:hover{
+   color: #00ffff;
+}
+
+
+
+
+
+
